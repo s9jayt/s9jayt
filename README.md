@@ -4,4 +4,4 @@
 
 🌱 I’m currently learning & exploring AI & ML concepts
 
-💞️ I’m looking to collaborate on Python, Golang
+💞️ I’m looking to collaborate on Python, Golang, and Agentic AI
